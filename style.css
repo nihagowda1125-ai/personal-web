@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    background-color: #f0f8ff;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: green;
+}
+
+img {
+    border-radius: 10px;
+}
